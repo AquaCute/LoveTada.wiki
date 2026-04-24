@@ -1,6 +1,5 @@
 塔打(2022-)，曾用網名タマニダマニ，是一位遊戲設計師。
 
-### 連結：
 * FB: https://www.facebook.com/tamanidamani/
 * FB粉專(已停用)：https://www.facebook.com/TamaniDamaniFB/
 * 推特：https://x.com/TamaniDamani
