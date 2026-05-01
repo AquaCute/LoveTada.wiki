@@ -1,8 +1,7 @@
 塔打(2002/10/06-)，本名趙劭杰，曾用網名J童話、賊童話(JFTstation)、タマニダマニ等，是一位遊戲設計師。
 
 * itch.io：https://tamanidamani.itch.io/
-* FB: https://www.facebook.com/tamanidamani/
-* FB粉專(已停用)：https://www.facebook.com/TamaniDamaniFB/
+* FB: [趙劭杰](https://www.facebook.com/tamanidamani/) [タマニダマニ粉專(已停止更新)](https://www.facebook.com/TamaniDamaniFB/)
 * IG：https://www.instagram.com/tamanidamani/
 * Threads: https://www.threads.com/@tamanidamani
 * 推特：https://x.com/TamaniDamani
